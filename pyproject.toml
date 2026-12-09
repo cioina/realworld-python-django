@@ -1,22 +1,22 @@
 [project]
-name = "python-build-standalone"
+name = "realworld-django-ninja"
 version = "0.1.0"
 description = "Produces standalone, highly-redistributable builds of Python."
 readme = "README.md"
-requires-python = ">=3.14.10"
+requires-python = ">=3.14.11"
 dependencies = [
     "annotated-types>=0.8.0",
     "asgiref>=3.13.0",
-    "django>=6.1.2",
+    "django>=6.1.4",
     "django-cors-headers>=4.9.0",
     "django-extensions>=4.1",
-    "django-ninja>=1.7.3",
-    "jwtninja>=2.0.0",
-    "email-validator>=2.3.0",
-    "markdown>=3.11.2",
+    "django-ninja>=1.8.0",
+    "jwtninja>=2.2.1",
+    "email-validator>=2.4.0",
+    "markdown>=3.11.4",
     "parameterized>=0.9.0",
     "psycopg2>=2.9.13",
-    "pydantic>=2.14.2",
+    "pydantic>=2.14.4",
     "sqlparse>=0.6.1",
     "typing-extensions>=4.16.0",
 ]
