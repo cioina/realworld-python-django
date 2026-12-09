@@ -143,51 +143,53 @@ Seriously, yes, for anything that crosses your mind. This is early-stage, I'll c
 - This project is now also released for the most part under the [MIT License](https://github.com/c4ffein/realworld-django-ninja/blob/master/LICENSE) by [c4ffein](https://github.com/c4ffein/).
 
 
+PS C:\Users\cioin> cd C:\Users\cioin\source\repos\python\realworld-python-django
 C:\Users\cioin\source\repos\python\realworld-python-django>uv sync
-Using CPython 3.14.10 interpreter at: C:\Python314\python.exe
+Using CPython 3.14.11 interpreter at: C:\Python314\python.exe
 Creating virtual environment at: .venv
-Resolved 99 packages in 1ms
-Installed 76 packages in 10.66s
+Resolved 99 packages in 4.78s
+Prepared 28 packages in 18.71s
+Installed 76 packages in 12.44s
  + annotated-types==0.8.0
  + antlr4-python3-runtime==4.13.2
  + asgiref==3.13.0
  + attrs==26.1.0
  + aws-xray-sdk==2.16.0
  + blinker==1.9.0
- + boto3==1.43.123
- + botocore==1.43.123
- + certifi==2026.10.23
+ + boto3==1.44.21
+ + botocore==1.44.21
+ + certifi==2026.11.20
  + cffi==2.1.1
- + cfn-lint==1.59.0
- + charset-normalizer==3.5.2
- + click==8.5.0
- + cryptography==50.0.2
- + django==6.1.2
+ + cfn-lint==1.62.0
+ + charset-normalizer==3.5.3
+ + click==8.5.1
+ + cryptography==51.0.1
+ + django==6.1.4
  + django-cors-headers==4.9.0
  + django-extensions==4.1
- + django-ninja==1.7.3
- + dnspython==2.9.1
+ + django-ninja==1.8.0
+ + dnspython==2.9.2
  + docker==7.2.0
- + email-validator==2.3.0
+ + email-validator==2.4.0
  + flask==3.1.3
  + flask-cors==6.0.5
- + graphql-core==3.3.1
- + idna==3.20
+ + graphql-core==3.3.2
+ + idna==3.21
  + itsdangerous==2.2.0
  + jinja2==3.1.6
  + jmespath==1.1.0
- + joserfc==1.7.7
- + jsonpatch==1.39
- + jsonpath-ng==1.15.0
- + jsonpointer==3.7
+ + joserfc==1.8.0
+ + jsonpatch==1.48
+ + jsonpath-ng==1.17.0
+ + jsonpointer==3.12
  + jsonschema==4.26.0
  + jsonschema-path==0.5.0
  + jsonschema-specifications==2025.9.1
- + jwtninja==2.0.0
- + lazy-object-proxy==1.13.0
- + markdown==3.11.2
+ + jwtninja==2.2.1
+ + lazy-object-proxy==1.13.1
+ + markdown==3.11.4
  + markupsafe==3.0.4
- + moto==5.2.5
+ + moto==5.2.7
  + mpmath==1.3.0
  + networkx==3.7
  + openapi-schema-validator==0.9.0
@@ -197,18 +199,18 @@ Installed 76 packages in 10.66s
  + psycopg2==2.9.13
  + py-partiql-parser==0.6.3
  + pycparser==3.12
- + pydantic==2.14.2
- + pydantic-core==2.50.2
- + pydantic-settings==2.16.2
+ + pydantic==2.14.4
+ + pydantic-core==2.50.5
+ + pydantic-settings==2.16.4
  + pyjwt==2.15.1
  + pyparsing==3.3.3
  + python-build-standalone==0.1.0 (from file:///C:/Users/cioin/source/repos/python/realworld-python-django)
  + python-dateutil==2.9.0.post0
  + python-dotenv==1.2.4
  + pywin32==312
- + pyyaml==6.0.3
+ + pyyaml==6.0.4
  + referencing==0.37.0
- + regex==2026.9.29
+ + regex==2026.12.8
  + requests==2.34.2
  + responses==0.26.3
  + rfc3339-validator==0.1.4
@@ -218,13 +220,14 @@ Installed 76 packages in 10.66s
  + sqlparse==0.6.1
  + sympy==1.14.0
  + typing-extensions==4.16.0
- + typing-inspection==0.4.4
+ + typing-inspection==0.4.5
  + tzdata==2026.6
  + urllib3==2.8.0
  + werkzeug==3.1.9
  + wrapt==2.5.2
- + xmltodict==1.0.4
+ + xmltodict==1.1.1
 
+ 
 C:\Users\cioin\source\repos\python\realworld-python-django>uv run python manage.py runserver 0.0.0.0:8000
 Watching for file changes with StatReloader
 Performing system checks...
